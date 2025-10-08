@@ -1,0 +1,581 @@
+/****** Global style  ******/
+html{
+    scroll-behavior: smooth;
+}
+::selection{
+    background-color: #20C997;
+    color: #fff;
+}
+:root{
+    --main-color: #1baa80;
+    --bg-light-grey:#20C997;
+}
+body{
+    font-family: "Lato", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: "Roboto", sans-serif;
+}
+*, 
+*::after,
+*::before{
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.main-color{
+    background-color: var(--bg-light-grey);
+}
+.bg-light-grey{
+    color: var(--bg-light-grey);
+}
+ul{
+    list-style-type: none;
+}
+.title h1{
+    position: absolute;
+    
+}
+.title h1::after{
+    content: '';
+    width: 30%;
+    height: 3px;
+    background-color:#20C997;
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translate(-50%);
+}
+.title h2{
+    color: #F2F4F4;
+    font-size: 70px;
+    font-weight: 700;
+    
+}
+/****** End Global style ******/
+.my-nav .nav-link.active{
+    color: #20c997;
+}
+.my-nav .nav-link:hover{
+    color: #20c997;
+}
+.my-nav i{
+    color: #fff;
+}
+.my-nav .fa-twitter:hover{
+    color: #00ACEE;
+}
+.my-nav .fac:hover{
+    color: #3B5998;
+}
+.my-nav .bol:hover{
+    color:#1baa80 ;
+}
+
+/****** Start herder style ******/
+.header{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.7) 0% 100%) , url(../images/intro-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.header button{
+    border-color: #20C997;
+    color: #20C997;
+    
+}
+.header button:hover{
+    background-color: #20C997;
+    color: #fff;
+}
+.header h1 span::after{
+    content: '';
+    animation: typing 15s infinite ease-in;
+}
+@keyframes typing {
+    0%{
+        content: 'D|';
+    }
+    1.3%{
+        content: 'De|';
+    }
+    2.6%{
+        content: 'Des|';
+    }
+    3.9%{
+        content: 'Desi|';
+    }
+    4.2%{
+        content: 'Desig|';
+    }
+    5.5%{
+        content: 'Design|';
+    }
+    6.8%{
+        content: 'Designe|';
+    }
+    8.1%{
+        content: 'Desiger|';
+    }
+    9.4%{
+        content: '';
+    }
+    10.7%{
+        content: 'Designer|';
+    }
+    12%{
+        content: 'Designe|';
+    }
+    13.3%{
+        content: 'Design|';
+    }
+    14.6%{
+        content: 'Desig|';
+    }
+    15.5%{
+        content: 'Desi|';
+    }
+    16.2%{
+        content: 'Des|';
+    }
+    17.2%{
+        content: 'De|';
+    }
+    18.2%{
+        content: 'D|';
+    }
+    18.5%{
+        content: 'D';
+    }
+    19.8%{
+        content: 'D|';
+    }
+    20.1%{
+        content: 'De|';
+    }
+    21.4%{
+        content: 'Dev|';
+    }
+    22.7%{
+        content: 'Devo|';
+    }
+    24%{
+        content: 'Devol|';
+    }
+    25.3%{
+        content: 'Devolo|';
+    }
+    26.6%{
+        content: 'Devolop|';
+    }
+    27.9%{
+        content: 'Devolope|';
+    }
+    29.1%{
+        content: 'Devoloper|';
+    }
+    30.4%{
+        content: 'Devolope|';
+    }
+    31.7%{
+        content: 'Devolop|';
+    }
+    33%{
+        content: 'Devolo|';
+    }
+    34.3%{
+        content: 'Devol|';
+    }
+    35.6%{
+        content: 'Devo|';
+    }
+    36.9%{
+        content: 'Dev';
+    }
+    38.2%{
+        content: 'De|';
+    }
+    39.5%{
+        content: 'D|';
+    }
+    40.8%{
+        content: 'P|';
+    }
+    42.1%{
+        content: 'Ph|';
+    }
+    43.4%{
+        content: 'Pho|';
+    }
+    44.7%{
+        content: 'Phot|';
+    }
+    46%{
+        content: 'Photo|';
+    }
+    47.3%{
+        content: 'Photog|';
+    }
+    48.6%{
+        content: 'Photogr|';
+    }
+    49.9%{
+        content: 'Photogra|';
+    }
+    51.2%{
+        content: 'Photograp|';
+    }
+    53.5%{
+        content: 'Photograph|';
+    }
+    55.8%{
+        content: 'Photographe|';
+    }
+    57.1%{
+        content: 'Photographer|';
+    }
+    58.4%{
+        content: 'Photographe|';
+    }
+    59.7%{
+        content: 'Photograph|';
+    }
+    61%{
+        content: 'Photograp|';
+    }
+    62.3%{
+        content: 'Photogra|';
+    }
+    63.6%{
+        content: 'Photogr|';
+    }
+    64.9%{
+        content: 'Photog|';
+    }
+    66.2%{
+        content: 'Photo|';
+    }
+    67.5%{
+        content: 'Pho|';
+    }
+    68.8%{
+        content: 'Ph|';
+    }
+    70.1%{
+        content: 'P|';
+    }
+    71.4%{
+        content: '|';
+    }
+       
+    72.7%{
+        content: 'S';
+    }
+       
+    74%{
+        content: 'Si|';
+    }
+       
+    75.3%{
+        content: 'Sim|';
+    }
+       
+    76.6%{
+        content: 'Simo|';
+    }
+       
+    77.9%{
+        content: 'Simon|';
+    }
+       
+    79.2%{
+        content: 'Simone|';
+    }
+    80.5%{
+        content: ' Simone o|';
+    }
+    81.8%{
+        content: 'Simone ol|';
+    }
+    83.1%{
+        content: 'Simone oli|';
+    }
+    84.4%{
+        content: 'Simone oliv|';
+    }
+    85.7%{
+        content: 'Simone olivi|';
+    }
+       
+    87%{
+        content: 'Simone olivia|';
+    }
+       
+    88.3%{
+        content: 'Simone olivi|';
+    }
+       
+    89.6%{
+        content: 'Simone oliv|';
+    }
+    90.6%{
+        content: 'Simone oli|';
+    }
+    91.5%{
+        content: 'Simone ol|';
+    }
+    92%{
+        content: 'Simone o|';
+    }
+    93%{
+        content: 'Simone |';
+    }
+    94%{
+        content: 'Simon|';
+    }
+    95%{
+        content: 'Simo|';
+    }
+    96%{
+        content: 'Sim|';
+    }
+    97%{
+        content: 'Si|';
+    }
+    98%{
+        content: 'S|';
+    }
+    100%{
+        content: '|';
+    }
+    
+       
+
+
+}
+/****** End header style ******/
+
+/****** Start about style ******/
+.about .inner p{
+    color:#4c4d4d ;
+
+}
+.about .bttn{
+    background-color: #20C997 ;
+    border:none;
+    color: #fff;
+    transition: background-color 0.5s;
+    
+}
+.about .bttn:hover{
+    background-color: #1CB085;
+   
+}
+/****** End about style ******/
+
+/****** Start What I Do Style ******/
+.what{
+    background-color: #F8F9FA;
+}
+.what .icons{
+    width: 100px;
+    height: 70px;
+    color: #20C997;
+}
+.what .icons i{
+    font-size: 30px;
+    font-weight: 900;
+}
+.what .content p{
+    color: #4c4d4d;
+}
+.what .content h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+/****** End What I Do style ******/
+.resume .inner span{
+   background-color: #20C997;
+
+}
+.resume .inner p{
+    color: #4c4d4d;
+}
+
+
+
+/****** start resume style ******/
+.resume .progress{
+    height: 10px;
+}
+.resume .progress-bar{
+    background-color: #20C997;
+}
+.resume .bttn{
+    display: block;
+    width: 250px;
+    height: 50px;
+    background-color:#fff;
+    border: 2px solid #6C757D;
+    color: #6C757D;
+    transition:background-color 1s ;
+    transition: color 1s;
+}
+.resume .bttn:hover{
+    background-color: #6C757D;
+    color: #fff;
+}
+/****** End resume style ******/
+
+/****** Start gallary style ******/
+
+.gallary .image{
+    position: relative;
+}
+.gallary .layer{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+    opacity: 0;
+    color: #fff;
+    transition:  opacity 1s;
+}
+.gallary .image:hover .layer{
+    opacity: 1;
+}
+.gallary .nav-link:hover{
+    color: #20C997;
+    
+}
+.gallary .nav-link{
+    color: #6C757D;
+}
+.gallary .nav-link.active{
+    color: #20C997;
+}
+
+
+/****** End gallary style ******/
+
+
+/****** Start client style ******/
+.client .my-card{
+    background-color: #F8F9FA;
+    border: none;
+}
+.client .my-card span{
+    color: #6c757d;
+    font-weight: 500;
+}
+.client .my-card .icons i{
+    font-weight: 900;
+    font-size: 14px ;
+}
+.client .carousel-indicators [data-bs-target]{
+    width: 18px;
+    height: 18px;
+    border: 1px solid #20C997;
+    border-radius: 50%;
+    text-indent: 0;
+}
+.client .my-car p{
+    width: 8px;
+    height: 8px;
+    border: 1px solid #1CB085;
+    border-radius: 50%;
+    background-color: #20C997;
+    margin: 2px 5px;
+}
+
+
+/****** End client style ******/
+
+
+
+/****** End client style ******/
+
+.contact .icons i{
+    color:#485B65;
+    transition: color 1s;
+    font-size: 18px;
+}
+.contact{
+    background-color: #F8F9FA;
+}
+.contact .icons i:hover{
+    color:#00ACEE;
+}
+
+/****** End client style ******/
+
+
+
+ @media screen and (min-width:992px) {
+     .title h2{
+        font-size: 132px ;
+        
+    } 
+    .about h3{
+        font-size: 28px;
+    }
+    .about .cll h4{
+        font-size: 48px;
+        font-weight: 500;
+        color: #6C757D;
+    }
+    .about .one{
+
+        border-bottom:none !important ;
+    }
+    .about .two{
+        border-bottom:none !important ;
+        border-right: 1px dotted #DEE2E6;
+    }
+
+.gallaary {  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1.1fr 0.9fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-auto-columns: 1fr;
+  gap: 25px 25px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "image-1 image-3 image-5"
+    "image-1 image-3 image-5"
+    "image-1 image-3 image-5"
+    "image-2 image-3 image-6"
+    "image-2 image-3 image-6"
+    "image-2 image-3 image-6"
+    "image-2 image-3 image-7"
+    "image-2 image-3 image-7"
+    "image-2 image-4 image-7"
+    "image-2 image-4 image-7"
+    ". image-4 image-7"
+    ". image-4 .";
+}
+
+.image-1 { grid-area: image-1; }
+
+.image-2 { grid-area: image-2; }
+
+.image-3 { grid-area: image-3; }
+
+.image-4 { grid-area: image-4; }
+
+.image-5 { grid-area: image-5; }
+
+.image-6 { grid-area: image-6; }
+
+.image-7 { grid-area: image-7; }
+
+
+
+ }

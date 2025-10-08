@@ -1,0 +1,68 @@
+* {
+    scroll-padding-top: 75px;
+}
+
+
+/* !=====> Navbar Section <==== */
+
+
+.navbar .nav-link {
+    color: inherit;
+}
+
+.navbar .nav-link.active {
+    color: tomato;
+    position: relative;
+}
+
+
+.navbar .nav-link:hover {
+    color: tomato;
+}
+
+/* !=====> Header Section <==== */
+
+header {
+    background-image: url(../images/circle-scatter-haikei.svg);
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.header-max-width {
+    max-width: 550px
+}
+
+
+/* !=====> Testimonial Section <==== */
+
+
+.carousel-item img {
+    transform: translateY(50%);
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-indent: unset;
+}
+
+/* !=====> Blog Section <==== */
+
+
+.nav-tabs .nav-link {
+    border-radius: 5px;
+    border: unset;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #0769C8;
+
+    border-radius: 5px;
+    color: white;
+}
+
+.nav-tabs .nav-link:hover {
+    border: unset;
+}
